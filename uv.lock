@@ -786,7 +786,7 @@ cli = [
 
 [[package]]
 name = "mcp-content-pipeline"
-version = "0.14.1"
+version = "0.15.1"
 source = { editable = "." }
 dependencies = [
     { name = "anthropic" },
